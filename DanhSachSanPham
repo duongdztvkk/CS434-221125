@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Danh sách sản phẩm</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .btn-create {
+        float: right;
+        padding: 8px 16px;
+        border: 1px solid #000;
+        background: #fff;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 50px;
+        font-size: 15px;
+    }
+
+    th, td {
+        border: 1px solid #000;
+        padding: 8px;
+        text-align: center;
+    }
+
+    th {
+        background: #f8f8f8;
+    }
+
+    .status {
+        color: #007bff;
+        font-weight: bold;
+    }
+
+    .action-btns i {
+        margin: 0 4px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .btn-sale {
+        padding: 3px 10px;
+        background: #eaeaea;
+        border: 1px solid #888;
+        cursor: pointer;
+        border-radius: 3px;
+        font-size: 13px;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>DANH SÁCH SẢN PHẨM</h2>
+<button class="btn-create">Tạo mới</button>
+
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Tên sản phẩm</th>
+            <th>Giá gốc</th>
+            <th>Giảm giá</th>
+            <th>Mô tả</th>
+            <th>Danh mục</th>
+            <th>Trạng thái</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Áo thun nam ICONDENIM Athleti...</td>
+            <td>349.000</td>
+            <td>20</td>
+            <td><i class="fa-solid fa-circle-exclamation"></i></td>
+            <td>Áo thun</td>
+            <td class="status">Hoạt động</td>
+            <td class="action-btns">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+                <button class="btn-sale">Giá giảm</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Áo thun nam Procool ICONDENIM...</td>
+            <td>287.000</td>
+            <td>20</td>
+            <td><i class="fa-solid fa-circle-exclamation"></i></td>
+            <td>Áo thun</td>
+            <td class="status">Hoạt động</td>
+            <td class="action-btns">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+                <button class="btn-sale">Giá giảm</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Áo thun nam ICONDENIM Orgnis A...</td>
+            <td>290.000</td>
+            <td>34</td>
+            <td><i class="fa-solid fa-circle-exclamation"></i></td>
+            <td>Áo thun</td>
+            <td class="status">Hoạt động</td>
+            <td class="action-btns">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+                <button class="btn-sale">Giá giảm</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Áo thun nam ICONDENIM Luminou...</td>
+            <td>299.000</td>
+            <td>10</td>
+            <td><i class="fa-solid fa-circle-exclamation"></i></td>
+            <td>Áo thun</td>
+            <td class="status">Hoạt động</td>
+            <td class="action-btns">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+                <button class="btn-sale">Giá giảm</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

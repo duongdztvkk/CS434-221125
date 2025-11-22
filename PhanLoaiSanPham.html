@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách phân loại</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    .title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .btn-create {
+        float: right;
+        background: #007bff;
+        color: #fff;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 60px;
+        font-size: 15px;
+    }
+
+    table th, table td {
+        border: 1px solid #000;
+        padding: 8px;
+        text-align: center;
+    }
+
+    table th {
+        background: #f2f2f2;
+        font-weight: bold;
+    }
+
+    .status-active {
+        background: #007bff;
+        color: white;
+        padding: 4px 6px;
+        border-radius: 4px;
+        display: inline-block;
+    }
+
+    .actions i {
+        cursor: pointer;
+        padding: 4px;
+        font-size: 16px;
+    }
+
+    .pagination {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .pagination button {
+        padding: 5px 10px;
+    }
+
+</style>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="title">DANH SÁCH PHÂN LOẠI</div>
+<a href="#" class="btn-create">Tạo mới</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Sản phẩm</th>
+            <th>Kích cỡ</th>
+            <th>Màu sắc</th>
+            <th>Số lượng</th>
+            <th>Mã phân loại</th>
+            <th>Tình trạng</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Áo Thun Nam ICONDENIM Orgnis Amilnes</td>
+            <td>M</td>
+            <td>Trắng</td>
+            <td>100</td>
+            <td>ATN100</td>
+            <td><span class="status-active">Hoạt động</span></td>
+            <td class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Áo Thun Nam ICONDENIM Orgnis Amilnes</td>
+            <td>L</td>
+            <td>Trắng</td>
+            <td>23</td>
+            <td>ATN100</td>
+            <td><span class="status-active">Hoạt động</span></td>
+            <td class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Áo Thun Nam ICONDENIM Altheltics Champlon</td>
+            <td>M</td>
+            <td>Trắng</td>
+            <td>20</td>
+            <td>ATNIM150</td>
+            <td><span class="status-active">Hoạt động</span></td>
+            <td class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Áo Thun Nam ICONDENIM Altheltics Champlon</td>
+            <td>S</td>
+            <td>Trắng</td>
+            <td>20</td>
+            <td>ATNIS150</td>
+            <td><span class="status-active">Hoạt động</span></td>
+            <td class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Áo Polo Nam ICONDENIM Nautical Stripes Orgnis</td>
+            <td>L</td>
+            <td>Trắng</td>
+            <td>20</td>
+            <td>ATN120L</td>
+            <td><span class="status-active">Hoạt động</span></td>
+            <td class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="pagination">
+    <button>&lt;</button>
+    <span>1 / 17</span>
+    <button>&gt;</button>
+</div>
+
+</body>
+</html>
