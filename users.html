@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý người dùng</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="users">
+<div class="page">
+  <div class="page-header">
+    <div>
+      <div class="breadcrumb">
+        <a href="index.html">Trang chủ</a> <span>/</span> <span>Quản lý người dùng</span>
+      </div>
+      <h1 class="page-title">Quản lý người dùng</h1>
+    </div>
+    <div style="display:flex;gap:8px;">
+      <button class="btn" id="userExportBtn">Xuất CSV</button>
+      <button class="btn btn-primary" id="userCreateBtn">Tạo mới</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <!-- FILTERS -->
+    <div class="filters">
+      <input type="text" id="userSearch" placeholder="Tìm theo tên / email...">
+      <select id="userRoleFilter">
+        <option value="all">Vai trò (tất cả)</option>
+        <option>Admin</option>
+        <option>Nhân viên</option>
+        <option>Sinh viên</option>
+      </select>
+      <select id="userStatusFilter">
+        <option value="all">Trạng thái (tất cả)</option>
+        <option>Hoạt động</option>
+        <option>Khóa</option>
+      </select>
+      <select id="userSort">
+        <option value="newest">Sắp xếp: mới nhất</option>
+        <option value="oldest">Sắp xếp: cũ nhất</option>
+      </select>
+    </div>
+
+    <!-- TOOLBAR -->
+    <div class="toolbar">
+      <button class="btn btn-sm" id="userClearFilter">Xóa lọc</button>
+      <button class="btn btn-sm" id="userLock">Khóa</button>
+      <button class="btn btn-sm" id="userUnlock">Mở khóa</button>
+      <span class="badge" id="userCountBadge">0 người dùng</span>
+    </div>
+
+    <!-- TABLE -->
+    <div class="table-wrapper">
+      <table>
+        <thead>
+        <tr>
+          <th>#</th>
+          <th>Họ tên</th>
+          <th>Email</th>
+          <th>Vai trò</th>
+          <th>Trạng thái</th>
+          <th>Ngày tạo</th>
+          <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="userTableBody">
+        <!-- render bằng JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <span class="helper" id="userPageInfo">Trang 1 / 1</span>
+      <button class="btn btn-sm" id="userPrevPage">&lt;</button>
+      <button class="btn btn-sm" id="userNextPage">&gt;</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL XEM CHI TIẾT USER -->
+<div class="modal-backdrop" id="userModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 class="modal-title" id="userModalTitle">Chi tiết người dùng</h2>
+      <button class="modal-close" data-close-user-modal>&times;</button>
+    </div>
+    <div class="modal-body" id="userModalBody"></div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

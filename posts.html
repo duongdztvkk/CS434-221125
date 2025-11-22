@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý bài viết</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="posts">
+<div class="page">
+  <div class="page-header">
+    <div>
+      <div class="breadcrumb">
+        <a href="index.html">Trang chủ</a> <span>/</span> <span>Quản lý bài viết</span>
+      </div>
+      <h1 class="page-title">Quản lý bài viết</h1>
+    </div>
+    <div style="display:flex;gap:8px;">
+      <button class="btn" id="postExportBtn">Xuất CSV</button>
+      <button class="btn btn-primary" id="postCreateBtn">Tạo mới</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <!-- FILTERS -->
+    <div class="filters">
+      <input type="text" id="postSearch" placeholder="Tìm theo tiêu đề / SKU...">
+      <select id="postCategoryFilter">
+        <option value="all">Loại (tất cả)</option>
+        <option>Áo thun</option>
+        <option>Quần jean</option>
+      </select>
+      <select id="postStatusFilter">
+        <option value="all">Trạng thái (tất cả)</option>
+        <option>Đang bán</option>
+        <option>Hết hàng</option>
+        <option>Ẩn</option>
+      </select>
+      <select id="postSort">
+        <option value="newest">Thời gian: mới nhất</option>
+        <option value="oldest">Thời gian: cũ nhất</option>
+      </select>
+    </div>
+
+    <!-- TOOLBAR -->
+    <div class="toolbar">
+      <button class="btn btn-sm" id="postClearFilter">Xóa lọc</button>
+      <button class="btn btn-sm">Duyệt</button>
+      <button class="btn btn-sm">Ẩn</button>
+      <button class="btn btn-sm">Xóa</button>
+      <span class="badge" id="postCountBadge">0 bài viết</span>
+    </div>
+
+    <!-- TABLE -->
+    <div class="table-wrapper">
+      <table>
+        <thead>
+        <tr>
+          <th>#</th>
+          <th>Hình</th>
+          <th>Tên sản phẩm</th>
+          <th>SKU</th>
+          <th>Danh mục</th>
+          <th>Giá (đ)</th>
+          <th>Tồn kho</th>
+          <th>Trạng thái</th>
+          <th>Ngày tạo</th>
+          <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="postTableBody">
+        <!-- render bằng JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <span class="helper" id="postPageInfo">Trang 1 / 1</span>
+      <button class="btn btn-sm" id="postPrevPage">&lt;</button>
+      <button class="btn btn-sm" id="postNextPage">&gt;</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL XEM CHI TIẾT BÀI VIẾT -->
+<div class="modal-backdrop" id="postModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 class="modal-title" id="postModalTitle">Chi tiết bài viết</h2>
+      <button class="modal-close" data-close-post-modal>&times;</button>
+    </div>
+    <div class="modal-body" id="postModalBody"></div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
