@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lịch sử đơn hàng</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            color: #333;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            border: 1px solid #eee; /* Khung bao ngoài mờ cho gọn */
+            padding: 20px;
+        }
+
+        /* --- SIDEBAR (Menu bên trái) --- */
+        .sidebar {
+            width: 250px;
+            border-right: 2px solid #ccc; /* Đường kẻ dọc ngăn cách */
+            padding-right: 20px;
+            margin-right: 30px;
+        }
+
+        .account-title {
+            font-size: 18px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .menu-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 0;
+            cursor: pointer;
+            color: #555;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .menu-item:hover {
+            color: #000;
+        }
+
+        .menu-item.active {
+            font-weight: bold;
+            color: #000;
+        }
+
+        .menu-item i {
+            width: 20px; /* Cố định chiều rộng icon để chữ thẳng hàng */
+            text-align: center;
+        }
+
+        /* --- MAIN CONTENT (Nội dung bên phải) --- */
+        .main-content {
+            flex: 1;
+        }
+
+        /* Tiêu đề bảng giống trong ảnh */
+        .table-title-box {
+            background-color: #f5f5f5; /* Màu nền xám nhẹ */
+            border: 1px solid #000;
+            border-bottom: none; /* Liền mạch với bảng */
+            padding: 15px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Bảng danh sách */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 12px 15px;
+            vertical-align: top; /* Căn lề trên để danh sách sản phẩm đẹp hơn */
+        }
+
+        th {
+            text-align: left;
+            font-weight: bold;
+            background: #fff;
+        }
+
+        /* Cột sản phẩm - cho phép xuống dòng */
+        .product-list p {
+            margin: 0 0 5px 0;
+            line-height: 1.4;
+        }
+        .product-list p:last-child {
+            margin-bottom: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="sidebar">
+            <div class="account-title">
+                <i class="fa-regular fa-user"></i> Thông Tin Tài Khoản
+            </div>
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <i class="fa-solid fa-user"></i> Hồ sơ của tôi
+                </li>
+                <li class="menu-item active">
+                    <i class="fa-solid fa-file-invoice"></i> Đơn hàng của tôi
+                </li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-lock"></i> Đổi mật khẩu
+                </li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            
+            <div class="table-title-box">
+                Danh Sách Đơn Hàng
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 40px;">#</th>
+                        <th>Mã đơn hàng</th>
+                        <th>Ngày mua</th>
+                        <th>Tổng tiền</th>
+                        <th>Trạng thái đơn hàng</th>
+                        <th>Sản phẩm</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>2502239</td>
+                        <td>9/5/2025</td>
+                        <td>803.601</td>
+                        <td>Đã thanh toán</td>
+                        <td class="product-list">
+                            <p>Áo Thun Nam ICONDENIM Orgnis Armlines</p>
+                            <p>Áo Thun Nam ICONDENIM Rattle Essence</p>
+                            <p>Áo Thun Nam ICONDENIM Atheltics Champion</p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>250238</td>
+                        <td>9/5/2025</td>
+                        <td>750.801</td>
+                        <td>Chưa thanh toán</td>
+                        <td class="product-list">
+                            <p>Áo Thun Nam ICONDENIM Orgnis Armlines</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+</body>
+</html>
